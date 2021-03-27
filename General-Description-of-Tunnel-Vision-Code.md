@@ -1,0 +1,1 @@
+Team 2642, the Pitt Pirates, was founded in 2008. We started our Github in 2012 to track our code. We started experimenting with swerve drive in the summer of 2019 and applied it in our 2020 robot, Tunnel Vision. After the 2020 season's cancelation, we made it a goal to improve upon our swerve drive system. This repository was created to document our progress.
